@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header>
+
+
+        <nav>
+            <ul>
+
+                <li><a href="#mysentencebox">Communicate </a></li>
+
+                <li><a href="/index.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+
+
+
+
+        <section class="mainbank">
+            <section class="categories">
+
+
+                <ul id="categorymenu">
+
+                    <li><button id="colorsbtn">Colors</button></li>
+                    <li><button id="numbersbtn">Numbers</button></li>
+                    <li><button id="feelingsbtn">Feelings</button></li>
+                </ul>
+
+
+
+                <form id="createcategoryform">
+                    <input type="text" id="inputcategory" placeholder="ie Animals">
+                    <button type="button" id="addnewcategory">+ Category</button>
+                </form>
+            </section>
+
+
+
+            <h3>
+                Add Words, Phrases, and Pictures To Your Bank
+            </h3>
+
+            <form>
+
+                <div class="formsection">
+                    <label>Word/Phrase</label>
+                    <input type="text" class="wordinput" id="wordinput" placeholder="ie Hello">
+                </div>
+
+
+
+                <div class="formsection">
+                    <label>Type</label>
+                    <select id="wordtype">
+                        <option value="word">Word</option>
+                        <option value="phrase">Phrase</option>
+                        <option value="photo">Picture</option>
+                    </select>
+                </div>
+
+
+
+                <div class="formsection">
+                    <label>Category</label>
+                    <select id="wordcategory">
+                        <option value="Colors">Colors</option>
+                        <option value="Numbers">Numbers</option>
+                        <option value="Feelings">Feelings</option>
+                        <option value="Phrase">Phrase</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <button type="button" class="uploadphoto" id="uploadphoto">Upload Photo</button>
+                <button type="button" id="addbankbtn">Add to bank!</button>
+            </form>
+
+
+
+        </section>
+
+
+
+        <section class="savedbank">
+
+            <h2> My Saved Bank</h2>
+            <section class="mysentencebox" id="mysentencebox">
+                <img src="/photos/roar dino.png" class="bankdino">
+                <img src="/photos/abc dino.png" class="bankdino2">
+                <textarea id="mysentence" rows="2" placeholder="Create Sentence Here"> </textarea>
+                <div class="senetencebuttons">
+                    <button class="talk" onclick="wordstovoice()"> SPEAK</button>
+
+                    <button class="delete">DELETE</button>
+                </div>
+            </section>
+
+
+            <section class="bmenubtns">
+
+                <button class="wordsbtn">Words </button>
+                <button class="phrasesbtn">Phrases </button>
+                <button class="photosbtn">Photos</button>
+            </section>
+
+
+            <section class="savedwords">
+            </section>
+
+
+            <section class="savedphrases">
+            </section>
+
+
+            <section class="savedphotos"> </section>
+
+            <section class="pagination">
+                <button id="previous">Previous</button>
+                <button id="next">Next</button>
+            </section>
+
+
+
+
+
+        </section>
+
+
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Words2Voice. All rights reserved.</p>
+    </footer>
+    <script src="JS/script.js" defer></script>
+    <script src="https://upload-widget.cloudinary.com/latest/global/all.js"></script>
+</body>
+
+</html>
