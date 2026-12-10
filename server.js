@@ -1,3 +1,4 @@
+
 // server.js
 
 require('dotenv').config();
@@ -14,7 +15,7 @@ let app = express();
 var port = process.env.PORT || 8080;
 //const MongoClient = require('mongodb').MongoClient
 
-//var passport = require('passport');
+var passport = require('passport');
 var flash = require('connect-flash');
 
 var morgan = require('morgan');
@@ -43,7 +44,7 @@ mongoose.connect(process.env.MONGODB_URI, {
   .then(() => console.log('connected to MongoDB'))
   .catch(err => console.log(err));// connect to our database
 
-//require('./config/passport.js')(passport); // pass passport for configuration
+require('./config/passport.js')(passport); // pass passport for configuration
 
 // set up our express application
 app.use(morgan('dev')); // log every request to the console
@@ -51,10 +52,29 @@ app.use(cookieParser()); // read cookies (needed for auth)
 app.use(bodyParser.json()); // get information from html forms
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static('Public'))
+app.use(session({
+  secret: process.env.SESSION_SECRET,
+  resave: true,
+  saveUninitialized: true
+}));
 
+app.use(passport.initialize());
+app.use(passport.session());
+app.use(flash());
 
 // Routes ===============================================================
+app.post('/signup', passport.authenticate('local-signup', {
+  successRedirect: '/bank.html',
+  failureRedirect: '/signup.html',
+  failureFlash: true
+}));
 
+
+app.post('/login', passport.authenticate('local-login', {
+  successRedirect: '/bank.html',
+  failureRedirect: '/index.html',
+  failureFlash: true
+}));
 
 app.post('/words', function (req, res) {
 
@@ -106,7 +126,7 @@ app.delete('/words/:id', (req, res) => {
 })
 
 app.delete('/categories/:id', (req, res) => {
-  Word.findOneAndDelete({ _id: req.params.id })
+  Category.findOneAndDelete({ _id: req.params.id })
     .then(data => res.json(data))
     .catch(err => res.status(500).json(err))
 })
@@ -146,5 +166,7 @@ app.use(flash()); // use connect-flash for flash messages stored in session
 // launch ======================================================================
 app.listen(port);
 console.log('The magic happens on port ' + port);
+
+
 
 
