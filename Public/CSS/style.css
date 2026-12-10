@@ -419,10 +419,10 @@ select {
 
 .bankdino2 {
     position: absolute;
-    top: 10px;
+    top: 5px;
     left: 55px;
     width: 250px;
-    height: 170px;
+    height: 160px;
     object-fit: contain;
    
 }
