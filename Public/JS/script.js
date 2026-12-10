@@ -162,7 +162,9 @@ function getMyWords() {
 function showInBank() {
 
 
-    document.querySelector('.savedphotos').innerText = "" // this stops a duplicate of a perviously added word  in the DOM when adding a new one
+    document.querySelectorAll('.savedphotos .dynamicphoto').forEach(function (photo) {
+    photo.remove()
+})// this stops a duplicate of a perviously added word  in the DOM when adding a new one
     document.querySelector('.savedwords').innerText = ""
     document.querySelector('.savedphrases').innerText = ""
 
@@ -211,12 +213,35 @@ function showInBank() {
             document.querySelector('.savedphrases').appendChild(box)
         }
 
+    
+        
+        
+        
+        
+     
+      
+        
         if (myWordbank[i].type === "photo") {
-            let img = document.createElement('img')
-            img.src = myWordbank[i].photo
-            box.appendChild(img)
-            document.querySelector('.savedphotos').appendChild(box)
-        }
+
+    box.classList.add('dynamicphoto')
+
+    let img = document.createElement('img')
+    img.src = myWordbank[i].photo
+    box.appendChild(img)
+    document.querySelector('.savedphotos').appendChild(box)
+}
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
     }
 
 
