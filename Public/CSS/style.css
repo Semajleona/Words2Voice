@@ -87,7 +87,7 @@ h3 {
 #signupbody {
     background-image: url('/photos/1.png');
     background-repeat: no-repeat;
-    background-size: 100% 102%;
+    background-size: 100% 100%;
     background-position: center;
     background-color: #FFFFFF;
     background-attachment: fixed;
@@ -250,9 +250,9 @@ h3 {
 }
 
 .mainbank h3 {
-    margin-top: 25px;
-    font-size: 28px;
-    font-weight: 600;
+    margin-top: 15px;
+    font-size: 40px;
+    font-weight: 900;
     color: #38752b;
 }
 
