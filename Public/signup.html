@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="Public/CSS/style.css">
+    <link rel="stylesheet" href="/CSS/style.css">
 </head>
 
 <body>
@@ -15,10 +15,8 @@
         <nav>
             <ul>
                 <li><a href="Public/dashboard.html">Home</a></li>
-                <li><a href="Public/bank.html">Bank </a></li>
-                <li><a href="Public/communicate.html">Communicate </a></li>
-                <li><a href="Public/practice.html">Practice </a></li>
-                <li><a href="Public/account.html">Account </a></li>
+
+
 
             </ul>
         </nav>
@@ -27,48 +25,27 @@
     <main>
 
 
+        <section class="loginPage">
 
+            <h2>Create Account</h2>
 
+            <form class="loginForm" action="/signup" method="POST">
 
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
 
+                <button type="submit" id="signinbtn">Sign Up</button>
 
+            </form>
 
+            <span>Already have an account?
+                <a href="/index.html">Sign In</a>
+            </span>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        </section> 
     </main>
 
     <footer>
