@@ -1,97 +1,115 @@
-@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Comic+Neue:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Comic+Neue:wght@400;700&display=swap');
+/* GOOGLE FONT */
 
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap');
+
+
+/* GLOBAL STYLING */
 
 * {
     box-sizing: border-box;
-
-
-}
-
-.loginPage {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.loginForm {
-    margin-top: 5px;
-
-    display: flex;
-    flex-direction: column;
-    background-color: #d3eaaf;
-    width: 500px;
-    height: 290px;
-    padding: 10px;
-    border: 10px solid #f68309;
-    border-radius: 10px;
-}
-
-.loginForm label {
-    font-size: 25px;
-    font-weight: 900;
-    color: #20c6b5;
-}
-
-
-.loginForm input {
-    font-size: 20px;
-    font-size: 20px;
-    border: 2px solid #f68309;
-    background-color: white;
-
-}
-
-#signbtn {
-    background-color: #18b9ce;
-    color: #f68309;
-    font-size: 30px;
-    text-align: center;
-    text-decoration: none;
-    border-radius: 5px;
-    border: 1px solid #38752b;
-}
-
-#signbtn:hover {
-    background-color: #d3eaaf;
+    font-family: "Lexend", sans-serif;
 }
 
 body {
-    background-color: white;
+    background-color: #FFFFFF;
+    color: #243047;
+    margin: 0;
 }
 
-#indexbody {
+button,
+input,
+select,
+textarea {
+    font-family: "Lexend", sans-serif;
+    border-radius: 5px;
+}
+
+button {
+    height: 45px;
+    width: 180px;
+    cursor: pointer;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+header {
+    margin-top: 0;
+}
+
+nav {
+    height: 50px;
+    width: 95%;
+    background-color: transparent;
+    position: absolute;
+    top: 7px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f68309;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+
+nav a:hover {
+    background-color: #ff9f43;
+    color: #38752b;
+}
+
+
+/* GENERAL HEADINGS */
+
+h2,
+h3 {
+    margin-top: 100px;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    color: #38752b;
+}
+
+
+
+/* DINOSAUR BACKGROUND */
+
+#indexbody,
+#signupbody {
     background-image: url('/photos/1.png');
     background-repeat: no-repeat;
     background-size: 100% 102%;
     background-position: center;
     background-color: #FFFFFF;
     background-attachment: fixed;
-}
-
-.categories,
-.mainbank,
-.savedbank {
-    width: 80%;
-    margin: 0 auto;
-}
-
-header {
-
-
-    margin-top: 0;
-
-
+    min-height: 100vh;
 }
 
 
-
-
+/* SIGN IN HEADING */
 
 #signin {
     margin-top: 0;
     text-align: center;
+}
+
+#signin h1 {
+    text-align: center;
+    color: #38752b;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 70px;
 }
 
 #sign p {
@@ -104,193 +122,228 @@ header {
     color: #243047;
 }
 
-nav {
 
+/* SIGN IN AND SIGN UP CONTAINERS */
 
-    height: 50px;
-    width: 95%;
-    background-color: transparent;
-    position: absolute;
-    top: 7px;
-}
-
-nav ul {
-
-    list-style-type: none;
+.loginPage,
+.signupPage {
     display: flex;
-    justify-content: flex-end;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-
-    margin: 25px;
+    gap: 20px;
+    padding: 25px;
+    margin: 60px auto 30px;
 }
 
-nav a:hover {
-    background-color: #ff9f04da;
-    color: #38752b;
-}
-
-nav a {
-    text-decoration: none;
-    color: #f68309;
-    font-size: 25px;
+.loginPage h2,
+.signupPage h2 {
+    font-size: 35px;
     font-weight: 700;
-
-    border-radius: 10px;
-    padding: 10px 20px;
-}
-
-
-#signin h1 {
-    text-align: center;
     color: #38752b;
-    font-size: 30px;
-    font-weight: bold;
-    margin-top: 70px;
+    margin: 10px 0;
 }
 
 
+/* SIGN IN AND SIGN UP FORMS */
+
+.loginForm,
+.signupForm {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFF9F0;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    padding: 30px;
+    gap: 15px;
+    border: 3px solid #38752b;
+    border-radius: 5px;
+}
 
 
-h2,
-h3 {
-    margin-top: 100px;
-    text-decoration: none;
-    font-size: 50px;
-    text-align: center;
+/* FORM LABELS */
+
+.loginForm label,
+.signupForm label {
+    font-size: 18px;
+    font-weight: 600;
     color: #38752b;
-    font-family: "Bagel Fat One", cursive;
+    text-align: left;
 }
 
 
+/* EMAIL AND PASSWORD INPUTS */
 
-/* BANK PAGE*/
-
-.categories {
-
+.loginForm input,
+.signupForm input {
     width: 100%;
-    margin: auto 0;
-    top: 20px;
-    background-color: transparent;
-    border-radius: 2px;
-
-    padding: 15px;
+    height: 50px;
+    padding: 12px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 400;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    color: #243047;
 }
 
-#categorymenu {
 
-    list-style-type: none;
+/* SIGN IN AND SIGN UP BUTTONS */
+
+#signbtn,
+#signinbtn,
+#signupbtn {
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
-    text-align: center;
-    gap: 25px;
-    flex-wrap: wrap;
-    gap: 15px;
-
-}
-
-#categorymenu button {
-    background-color: #d3eaaf;
-    color: rgba(77, 37, 11, 0.994);
-    border-radius: 15px;
-
-    font-weight: 900;
-    font-size: 20px;
-    padding: 12px 25px;
-}
-
-#createcategoryform {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-
-}
-
-button {
-    height: 45px;
-    width: 180px;
-
-}
-
-button,
-input,
-select {
-    font-family: "Comic Neue", cursive;
-}
-
-/*#wordinput {
-    border-radius: 10px;
-    font-size: 18px;
-    width: 350px;
+    width: 100%;
     height: 50px;
-
-}
-
-#inputcategory {
-    border-radius: 10px;
-    font-size: 18px;
-    width: 350px;
-    height: 50px;
-}*/
-
-select {
-    border-radius: 10px;
-    font-size: 18px;
-    width: 350px;
-    height: 50px;
-}
-
-#addnewcategory,
-#addbankbtn {
-
-    background-color: #ff9f43;
-    color: rgba(77, 37, 11, 0.994);
-    border-radius: 20px;
-    font-weight: 900;
-    font-size: 20px;
-}
-
-#uploadphoto {
     background-color: #38752b;
-    color: rgba(77, 37, 11, 0.994);
-    border-radius: 20px;
-    font-weight: 900;
+    color: #FFFFFF;
     font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
 }
 
-#uploadphoto,
-#addbankbtn {
-    color: rgba(77, 37, 11, 0.994);
-    border: 1px solid #38752b;
-    border-radius: 10px;
-    font-size: 20px;
-    font-weight: 700;
-    padding: 15px 25px;
 
+/* CREATE ACCOUNT AND SIGN IN LINKS */
+
+.signupLink,
+.signinLink,
+.loginPage span,
+.signupPage span {
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #243047;
+    margin-top: 10px;
 }
+
+.signupLink a,
+.signinLink a,
+.loginPage span a,
+.signupPage span a {
+    display: inline-block;
+    background-color: #ff9f43;
+    color: #4d250b;
+    padding: 10px 20px;
+    margin-left: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #f68309;
+    border-radius: 5px;
+}
+
+
+
+
+/* MAIN BANK CONTAINER */
 
 .mainbank {
     width: 90%;
-    margin: 70px auto 10px;
+    margin: 90px auto 10px;
     background-color: #FFF9F0;
     border: 2px solid #38752b;
-    border-radius: 15px;
+    border-radius: 5px;
     padding: 20px;
 }
 
 .mainbank h3 {
-    margin-top: 20px;
+    margin-top: 25px;
     font-size: 28px;
-    font-family: "Bagel Fat One";
+    font-weight: 600;
     color: #38752b;
 }
 
 
+/* CATEGORY SECTION */
 
+.categories {
+    width: 100%;
+    margin: 0 auto;
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+
+/* CATEGORY MENU */
+
+#categorymenu {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 15px;
+    padding: 0;
+}
+
+
+/* CATEGORY BUTTONS */
+
+#categorymenu button {
+    background-color: #d3eaaf;
+    color: #4d250b;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 10px 20px;
+    width: auto;
+    min-width: 140px;
+}
+
+
+/* CREATE CATEGORY FORM */
+
+#createcategoryform {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+/* ADD CATEGORY AND ADD BANK BUTTONS */
+
+#addnewcategory,
+#addbankbtn {
+    background-color: #ff9f43;
+    color: #4d250b;
+    border: 2px solid #f68309;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 18px;
+    height: 45px;
+}
+
+
+/* UPLOAD PHOTO BUTTON */
+
+#uploadphoto {
+    background-color: #38752b;
+    color: #FFFFFF;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 18px;
+    height: 45px;
+}
+
+
+/* ADD WORD BANK FORM */
 
 .mainbank form {
     display: flex;
@@ -298,61 +351,48 @@ select {
     justify-content: center;
     flex-wrap: wrap;
     align-items: flex-end;
-    gap: 10px;
+    gap: 15px;
     margin: 0 auto;
     width: 100%;
-    margin: 0 auto;
 }
-
 
 .formsection {
     display: flex;
     flex-direction: column;
-    gap: 8px
+    gap: 8px;
 }
+
+
+/* BANK FORM INPUTS AND DROPDOWNS */
 
 .mainbank input,
 .mainbank select,
 .categories input {
-
     width: 250px;
     height: 45px;
     background-color: #FFFFFF;
-    border: 3px solid grey;
-    border-radius: 10px;
+    border: 2px solid #38752b;
+    border-radius: 5px;
     padding: 10px;
-    font-size: 20px;
-    color: rgba(77, 37, 11, 0.994);
+    font-size: 16px;
+    color: #4d250b;
+}
 
-
+select {
+    border-radius: 5px;
+    font-size: 18px;
+    width: 350px;
+    height: 50px;
 }
 
 .mainbank label {
-    font-size: 22px;
-    font-weight: 700;
-    color: #38752b
+    font-size: 18px;
+    font-weight: 600;
+    color: #38752b;
 }
 
 
 
-/* saved bank section */
-
-
-.bankdino {
-    position: absolute;
-    top: 10px;
-    right: 55px;
-    width: 320px;
-    height: auto;
-}
-
-.bankdino2 {
-    position: absolute;
-    top: 10px;
-    left: 55px;
-    width: 320px;
-    height: 180px;
-}
 
 .savedbank {
     position: relative;
@@ -366,187 +406,230 @@ select {
     padding: 20px;
     background-color: #d3eaaf;
     border: 2px solid #38752b;
-    border-radius: 15px;
+    border-radius: 5px;
 }
 
 .savedbank h2 {
-    font-family: "Bagel Fat One";
     color: #38752b;
-    font-size: 50px;
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 20px;
 }
 
+
+/* DINOSAUR IMAGES */
+
+.bankdino {
+    position: absolute;
+    top: 10px;
+    right: 55px;
+    width: 320px;
+    height: auto;
+    pointer-events: none;
+}
+
+.bankdino2 {
+    position: absolute;
+    top: 10px;
+    left: 55px;
+    width: 320px;
+    height: 180px;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+
+/* SAVED WORDS, PHRASES AND PHOTOS */
 
 .savedbank .savedwords,
 .savedbank .savedphrases,
 .savedbank .savedphotos {
-    height: 350px;
+    min-height: 350px;
     width: 90%;
-
-    color: #20c6b5;
-    font-size: 30px;
-    font-weight: 900;
+    color: #243047;
+    font-size: 25px;
+    font-weight: 600;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 15px;
-    border-radius: 15px;
-    border: 2px solid green;
+    border-radius: 5px;
+    border: 2px solid #38752b;
     background-color: transparent;
     padding: 15px;
-
 }
 
 
-
+/* INDIVIDUAL BANK CARDS */
 
 .bankitem {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 15px;
     align-items: center;
+    gap: 15px;
     background-color: #FFF9F0;
-    border: 3px solid #38752b;
-    border-radius: 15px;
+    border: 2px solid #38752b;
+    border-radius: 5px;
     padding: 15px;
     width: 180px;
     flex-shrink: 0;
 }
 
+
+/* WORDS INSIDE BANK CARDS */
+
 .bankitem span {
     flex: 1;
-    font-family: "Comic Neue";
-    font-size: 25px;
-    font-weight: 900;
+    font-size: 22px;
+    font-weight: 600;
     text-align: center;
-    color: rgba(77, 37, 11, 0.994);
+    color: #4d250b;
+    overflow-wrap: anywhere;
 }
+
+
+/* BANK CARD IMAGES */
 
 .bankitem img {
     width: 100px;
     height: 100px;
     object-fit: contain;
+    border-radius: 5px;
 }
+
+
+/* EDIT AND DELETE BUTTONS */
 
 .savedbank .bankitem button {
     width: auto;
     height: 35px;
     font-size: 14px;
-    font-weight: 700;
-    color: rgba(77, 37, 11, 0.994);
+    font-weight: 600;
+    color: #4d250b;
     border: 1px solid #38752b;
-    border-radius: 8px;
+    border-radius: 5px;
     padding: 8px 12px;
-    font-size: 16px;
 }
-
-
-
 
 .savedbank .bankitem button:first-of-type {
-    background-color: #e58124;
-
+    background-color: #ff9f43;
 }
-
 
 .savedbank .bankitem button:last-of-type {
     background-color: #18b9ce;
-
 }
 
 
-.categories,
-.mainbank {
+/* CARD BUTTON CONTAINER */
 
-
-    padding-top: 0px;
-    padding-bottom: 10px;
-}
-
-.pagination {
+.cardbuttons {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 20px;
-    margin-top: 10px;
+    gap: 10px;
+    order: 1;
 }
 
-
-
-
-
-/* COMMUNICATE PAGE */
-
-/* SENTENCE BUILDER */
 
 .mysentencebox {
     width: 90%;
     background-color: #FFF9F0;
-    border: 3px solid #f68309;
+    border: 2px solid #f68309;
+    border-radius: 5px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 15px;
     padding: 20px;
-    border-radius: 15px;
-
-
 }
+
+
+/* SENTENCE TEXT AREA */
 
 #mysentence {
     width: 90%;
     height: 200px;
-    border-radius: 20px;
+    border-radius: 5px;
     background-color: #FFFFFF;
-    color: #e58124;
-    font-size: 35px;
-    font-weight: 900;
-    font-family: "Comic Neue";
-
+    color: #4d250b;
+    font-size: 30px;
+    font-weight: 600;
     padding: 20px;
     border: 2px solid #38752b;
-
+    resize: none;
 }
 
+
+/* SPEAK AND DELETE BUTTON CONTAINER */
+
+.senetencebuttons,
 .sentencebuttons {
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
-/* SPEAK AND CLEAR BUTTONS */
+
+/* SPEAK AND DELETE BUTTONS */
 
 .mysentencebox .talk,
 .mysentencebox .delete {
-    background-color: #2EC4B6;
-    color: #243047;
-    border-radius: 15px;
+    color: #38752b;
+    border-radius: 5px;
     border: 2px solid #38752b;
-    font-weight: bold;
-    font-size: 25px;
+    font-weight: 700;
+    font-size: 22px;
     height: 60px;
     width: 180px;
-    font-size: 25px;
-    color: #e58124
 }
 
 .mysentencebox .talk {
     background-color: #d3eaaf;
-
 }
-
 
 .mysentencebox .delete {
     background-color: #FFF9F0;
-
 }
 
-/* WORDS, PHRASES AND PICTURES SECTIONS */
+
+/* MENU BUTTON CONTAINER */
+
+.bmenubtns,
+.btns,
+btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 90%;
+}
+
+
+/* WORDS, PHRASES AND PHOTOS BUTTONS */
+
+.wordsbtn,
+.phrasesbtn,
+.photosbtn {
+    border: 2px solid #38752b;
+    color: #4d250b;
+    border-radius: 5px;
+    height: 60px;
+    width: 190px;
+    background-color: #FFF9F0;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+
+/* SAVED ITEM CONTAINERS */
 
 .savedwords,
 .savedphrases,
@@ -558,29 +641,23 @@ select {
     flex-wrap: wrap;
     gap: 20px;
     padding: 20px;
-    border: 1px solid #FF9F68;
+    border: 1px solid #f68309;
+    border-radius: 5px;
 }
 
 
 /* WORD BUTTONS */
-.cardbuttons {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    order: 1;
-    /*puts buttons under pic w/o changing the js*/
-}
 
 .savedwords button {
     background-color: #2EC4B6;
     color: #243047;
-    border-radius: 15px;
-    font-weight: 900;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    font-weight: 600;
     height: 65px;
     width: 200px;
-    font-size: 25px;
+    font-size: 22px;
     padding: 10px;
-
 }
 
 
@@ -589,28 +666,32 @@ select {
 .savedphrases button {
     background-color: #FF6B6B;
     color: #243047;
-    border-radius: 15px;
-    font-weight: 900;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    font-weight: 600;
     height: 65px;
     width: 200px;
-    font-size: 22px;
+    font-size: 20px;
     padding: 10px;
-
 }
+
+
+/* PHOTO BUTTONS */
 
 .savedphotos button {
     background-color: #FF6B6B;
     color: #243047;
-    border-radius: 15px;
-    font-weight: 900;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    font-weight: 600;
     height: 65px;
     width: 200px;
-    font-size: 25px;
+    font-size: 22px;
     padding: 10px;
-
 }
 
-/* PICTURE BUTTONS */
+
+/* PICTURE CARDS */
 
 .savedphotos img {
     width: 120px;
@@ -618,12 +699,13 @@ select {
     object-fit: contain;
     background-color: #FFFFFF;
     border: 2px solid #2EC4B6;
-    border-radius: 15px;
+    border-radius: 5px;
     padding: 10px;
     cursor: pointer;
 }
 
 
+/* COMMUNICATION PAGE CONTAINERS */
 
 .commpage .savedwords,
 .commpage .savedphrases {
@@ -635,71 +717,211 @@ select {
     padding: 20px;
 }
 
-.wordsbtn,
-.phrasesbtn,
-.photosbtn {
-    border: 2px solid rgba(77, 37, 11, 0.994);
-    color: rgba(77, 37, 11, 0.994);
-    gap: 20px;
-    border-radius: 20px;
-    height: 60px;
-    width: 190px;
-    background-color: #d3eaaf;
-    font-size: 30px;
-    font-weight: 700;
-    font-weight: bold;
+
+/* HIDE PHRASES AND PHOTOS ON PAGE LOAD */
+
+.savedbank .savedphrases,
+.savedbank .savedphotos,
+.commpage .savedphrases,
+.commpage .savedphotos,
+.savedphrases,
+.savedphotos {
+    display: none;
 }
 
 
 
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+
+/* PREVIOUS AND NEXT BUTTONS */
 
 #previous,
 #next {
     background-color: #38752b;
     color: #FFF9F0;
-    border: 3px solid #d3eaaf;
-    border-radius: 15px;
-    font-size: 15px;
-    font-weight: 900;
+    border: 2px solid #38752b;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
     width: 140px;
-    height: 50px;
-
+    height: 45px;
 }
 
 
 
-
-
-
-
-
-
-
-
-
-Footer {
-    position: fixed;
-    padding-top: 30px;
-    margin-top: 80px;
-    height: 80px;
+footer {
+    width: 100%;
+    padding: 20px;
+    margin-top: 30px;
     background-color: transparent;
     text-align: center;
-    font-weight: 900;
-    font-size: 22px;
-    color: #38752b
+    font-weight: 500;
+    font-size: 16px;
+    color: #38752b;
 }
 
-btns {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15;
-}
 
-.savedphotos {
-    display: none;
-}
 
-.savedphrases {
-    display: none;
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 10px;
+        padding: 15px;
+        margin: 0;
+    }
+
+    nav a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    #indexbody,
+    #signupbody {
+        background-size: cover;
+    }
+
+    #signin h1 {
+        font-size: 25px;
+        padding: 15px;
+    }
+
+    .loginPage,
+    .signupPage {
+        padding: 15px;
+        margin-top: 50px;
+    }
+
+    .loginForm,
+    .signupForm {
+        width: 100%;
+        max-width: 500px;
+        padding: 20px;
+    }
+
+    .loginPage h2,
+    .signupPage h2 {
+        font-size: 28px;
+    }
+
+    .mainbank {
+        width: 95%;
+        margin-top: 20px;
+        padding: 15px;
+    }
+
+    .mainbank h3 {
+        font-size: 22px;
+    }
+
+    .mainbank input,
+    .mainbank select,
+    .categories input {
+        max-width: 100%;
+    }
+
+    .formsection {
+        width: 100%;
+    }
+
+    .formsection input,
+    .formsection select {
+        width: 100%;
+    }
+
+    .savedbank {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .savedbank h2 {
+        font-size: 28px;
+        margin-top: 20px;
+    }
+
+    .bankdino,
+    .bankdino2 {
+        display: none;
+    }
+
+    .mysentencebox {
+        width: 100%;
+        padding: 15px;
+    }
+
+    #mysentence {
+        width: 100%;
+        font-size: 22px;
+        height: 150px;
+    }
+
+    .mysentencebox .talk,
+    .mysentencebox .delete {
+        width: 120px;
+        font-size: 18px;
+    }
+
+    .senetencebuttons,
+    .sentencebuttons {
+        gap: 10px;
+    }
+
+    .bmenubtns {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .wordsbtn,
+    .phrasesbtn,
+    .photosbtn {
+        width: 100px;
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .savedbank .savedwords,
+    .savedbank .savedphrases,
+    .savedbank .savedphotos {
+        width: 100%;
+        min-height: 350px;
+        padding: 10px;
+    }
+
+    .bankitem {
+        width: 140px;
+        padding: 10px;
+    }
+
+    .bankitem span {
+        font-size: 18px;
+    }
+
+    .pagination {
+        gap: 10px;
+    }
+
+    #previous,
+    #next {
+        width: 120px;
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
 }
